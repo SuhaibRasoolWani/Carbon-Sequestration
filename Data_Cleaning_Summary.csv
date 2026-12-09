@@ -1,0 +1,13 @@
+Description,Value
+Original observations,186.0
+Input variables,7.0
+Target variables,1.0
+Exact duplicates removed,0.0
+Missing target observations removed,0.0
+Potentially invalid observations flagged,0.0
+Repeated input observations,4.0
+Outlier observations flagged,92.0
+Cleaned observations,186.0
+Incomplete observations retained,22.0
+Complete-case observations,164.0
+Data retention percentage,100.0
